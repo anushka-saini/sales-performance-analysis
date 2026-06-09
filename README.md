@@ -20,12 +20,16 @@ and least — profit.
 | Excel | Data export and summary |
 
 ## Project Structure
+
+```
 sales_analysis/
 ├── SampleSuperstore.csv        # Raw dataset (9,994 rows)
 ├── sales_analysis.ipynb        # Full Python analysis
 ├── sales_charts.png            # Python visualizations
 ├── sales_summary.xlsx          # Exported summary tables
 └── README.md                   # Project documentation
+```
+
 ## Dashboard Preview
 ![Sales Charts](sales_charts.png)
 
